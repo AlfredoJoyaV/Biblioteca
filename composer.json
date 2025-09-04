@@ -1,0 +1,15 @@
+{
+    "name": "erick/biblioteca",
+    "autoload": {
+        "psr-4": {
+            "Erick\\Biblioteca\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Erick Joya",
+            "email": "ejoyavaz@gmail.com"
+        }
+    ],
+    "require": {}
+}
